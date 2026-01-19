@@ -1,0 +1,107 @@
+/* Reset default browser styles for all elements */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Header & Footer Blue Background Styling */
+.blueBG {
+  font-family: Dancing Script;
+  font-style: Bold;
+  background-color: #195774;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 25px;
+}
+/* Banner Section Styling */
+.banner {
+  background-color: gold;
+  margin-bottom: 20px;
+}
+/* Banner image fills container */
+.banner-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* Container for displaying 3 or 2 puppies in a row */
+.three-puppies,
+.two-puppies {
+  /* display: flex; */
+  display: block;
+  width: 80%;
+  margin: 20px auto;
+  gap: 20px;
+  justify-content: space-between;
+}
+/* Individual puppy images responsive */
+.puppy1 img,
+.puppy2 img,
+.puppy3 img,
+.puppy4 img {
+  width: 100%;
+  height: auto;
+}
+.puppy1,
+.puppy3 {
+  margin-bottom: 50px;
+}
+/* Missing Puppy Box Styling */
+.missing-puppy {
+  display: none;
+  width: 100%;
+  height: auto;
+  background-color: #f04d65;
+  border-radius: 10px; 
+  align-items: center;
+  justify-content: center;
+}
+/* Text inside Missing Puppy Box */
+.missing-puppy p {
+  box-sizing: border-box; 
+  color: black;
+  font-size: 5vw;
+  font-weight: bold;
+  padding: 30px;
+  text-align: center;
+  
+}
+/* Additional Text Above Puppy Section */
+.more-puppies-text {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+/* Footer Styling */
+.footer {
+  background-color: #195774;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .three-puppies,
+  .two-puppies {
+    display: flex;
+    justify-content: space-between;
+  }
+  .missing-puppy {
+    display: block;
+  }
+  .puppy1,
+  .missing-puppy,
+  .puppy2 {
+    width: 33%;
+  }
+  .puppy3,
+  .puppy4 {
+    width: 48%;
+  }
+  .puppy1,
+  .puppy3 {
+    margin-bottom: 0;
+  }
+}
